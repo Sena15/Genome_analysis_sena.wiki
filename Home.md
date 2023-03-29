@@ -1,4 +1,4 @@
-# project plan 
+# Project plan 
 
 ## **Overview** 
 
