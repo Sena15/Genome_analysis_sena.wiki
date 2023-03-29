@@ -57,4 +57,7 @@ Phylogenetic placements - **phylophlan** - Computational pipeline for building h
 
 Functional Annotation - **Prokka** - pipeline that combines different tools for the annotation of prokaryote genomes.
 
-RNA expression analysis of assembled genomes - 
+RNA expression analysis of assembled genomes
+
+Mapping - **BWA** - mapping low-divergent sequences against a reference genome.
+
