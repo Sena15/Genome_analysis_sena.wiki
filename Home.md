@@ -7,7 +7,7 @@ The research objective is to identify the metabolic potential and gene expressio
 
 ## **Methodology**
 
-### The main analyses that can probably be used
+### The main analyses that can be used
 
 1. Data preprocessing
 
