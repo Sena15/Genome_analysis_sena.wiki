@@ -4,7 +4,7 @@
 Welcome to my Genome analysis wiki page.
 
 
-I am working on paper 4 for this project.
+I am working on paper 3 for this project.
 
 
 Paper name: "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” "
