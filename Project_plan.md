@@ -30,7 +30,7 @@ The research objective is to identify the metabolic potential and gene expressio
 
 Quality control - FastQC - ~ 15 min
 
-Trimming - Sickle 
+Trimming - Trimmomatic - ~ 1.5 hours 
 
 Assembly Genome - Megahit - ~ 6 hours
 
@@ -38,9 +38,15 @@ Binning - Metabat - ~ < 30 mins
 
 Quality check -CheckM - ~ 2 hours
 
-phylogenetic analysis - phylophlan - ~ 6 hours
+Evaluation - Metaquast - ~ 50 mins
+
+Phylogenetic analysis - phylophlan - ~ 6 hours
 
 Annotation - Prokka - ~ 1 hour
+
+Alignment - BWA - ~ 3 hours
+
+Differential expression - HTseq - ~ 3 hours
 
 
 ## **Required resources like tools, software**
