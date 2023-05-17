@@ -67,3 +67,5 @@ RNA expression analysis of assembled genomes
 
 Mapping - **BWA** - mapping low-divergent sequences against a reference genome.
 
+For finding the actual expression analysis we use **HTseq**
+
