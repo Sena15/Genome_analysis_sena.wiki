@@ -58,7 +58,7 @@ Differential expression - HTseq
 
 **Quality control**
 
-Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads seem and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input [1].The criteria were as follows:
+Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads seem and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.The criteria were as follows:
 
 -f fastqc
 
@@ -97,7 +97,7 @@ We only have problems with the RNA data since it has not been trimmed, and this 
 
 **Trimming: Trimmomatic**
 
-Trimmomatic is a fast, multithreaded command line utility that may be used to trim, crop, and remove adapters from Illumina (FASTQ) data. According to the library preparation and downstream application, these adapters may actually be an issue, so it is preferable to get rid of them. Since our data consists of paired-end Illumina reads, we will use Trimmomatic's "pair-end mode," which accepts two input files and generates four output files (two paired and two unpaired) [2]. The criteria were as follows:
+Trimmomatic is a fast, multithreaded command line utility that may be used to trim, crop, and remove adapters from Illumina (FASTQ) data. According to the library preparation and downstream application, these adapters may actually be an issue, so it is preferable to get rid of them. Since our data consists of paired-end Illumina reads, we will use Trimmomatic's "pair-end mode," which accepts two input files and generates four output files (two paired and two unpaired)****. The criteria were as follows:
 
 PE - paired end mode 
 phred33 - Quality control
@@ -206,9 +206,11 @@ It's possible that because Metaquast employs a predetermined number of databases
 
 Results from SRR4342129:
 
-
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_29.png)
 
 Results from SRR4342133:
+
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_33.png)
 
 As previously stated, the reference publication used larger contigs and more data, and the following table shows that the great majority of our contigs are shorter than 1 kbp.
 
@@ -230,7 +232,9 @@ Contig coverage informs you of the typical number of reads that were made availa
 
 2. Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins. Do the numbers add up?
 
-Imagw:
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/sequence_headers_29.png)
+
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/sequence_headers_33.png)
 
 There are fewer contigs than there are overall. This is a result of the filters employed when MetaBat was operating. The default minimum length of 2500 bp imposed by Metabat resulted in the exclusion of many contigs.
 
@@ -240,7 +244,7 @@ There are fewer contigs than there are overall. This is a result of the filters 
 
 **CheckM**
 
-When working with metagenomes, CheckM offers a set of tools for evaluating the quality of genomes. It provides you with a number of fundamental genome/bin statistics, estimates the completeness and contamination, and provides you with a rough taxonomic ID [6]. This software produces report files and accepts fasta files as input the parameters used were. 
+When working with metagenomes, CheckM offers a set of tools for evaluating the quality of genomes. It provides you with a number of fundamental genome/bin statistics, estimates the completeness and contamination, and provides you with a rough taxonomic ID [4]. This software produces report files and accepts fasta files as input the parameters used were. 
 
 -x fa - Format is specified 
 --reduced_tree
@@ -278,6 +282,8 @@ for SRR4342129:
 
 for SRR4342133
 
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_33.png)
+
 
 We receive a large number of parameters from CheckM, as shown in the table above, but we wish to pay particular attention to completeness and contamination. These two characteristics will help us determine the bin's quality. Therefore, for the next analyses, we only chose the bins that had a low level of contamination and a high degree of completeness.
 
@@ -288,7 +294,7 @@ We receive a large number of parameters from CheckM, as shown in the table above
 ### 5. Functional Annotation
 
 **Prokka**
-Prokka is a software pipeline that combines different tools for the annotation of prokaryotic genomes. It combines both structural and functional annotation by predicting and identifying genetic elements encoded in the genome [4]. This software takes as input fasta files and returns, among others gff files. The parameters used were:
+Prokka is a software pipeline that combines different tools for the annotation of prokaryotic genomes. It combines both structural and functional annotation by predicting and identifying genetic elements encoded in the genome [5]. This software takes as input fasta files and returns, among others gff files. The parameters used were:
 
 --kingdom: the default setting is bacteria, but in same cases it was specified to be archaea.
 --prefix: file name output.
@@ -360,7 +366,7 @@ Either a difference in transcription activity or the abundance of the bins can a
 
 **HTseq**
 
-You might be interested in learning how many RNA reads map to various genomic characteristics, such as genes or a particular contig, after mapping the reads to a reference. This is a crucial step in doing a differential expression analysis [10] to examine the expression of certain genes.
+You might be interested in learning how many RNA reads map to various genomic characteristics, such as genes or a particular contig, after mapping the reads to a reference. This is a crucial step in doing a differential expression analysis to examine the expression of certain genes.
 
 Only the bins with contamination levels less than 11% underwent this study.
 
@@ -392,7 +398,7 @@ Since many of the highly expressed proteins aren't recognized by Prokka, we can'
 
 **Phylophlan**
 
-is a computational pipeline for reconstructing phylogenetic trees with high resolution and accuracy using whole-genome sequence data. For metagenomic analysis, it is particularly recommended [11]. This software produces a Newick Tree and a PhyloXML file from a genome file and two fasta files as its input and output, respectively.
+is a computational pipeline for reconstructing phylogenetic trees with high resolution and accuracy using whole-genome sequence data. For metagenomic analysis, it is particularly recommended. This software produces a Newick Tree and a PhyloXML file from a genome file and two fasta files as its input and output, respectively.
 
  The parameters used were:
 
@@ -416,9 +422,9 @@ When phylogenetic placement assigns a species to the incorrect taxon, the antici
 
 ### REFERENCES
 
-MEGAHIT - Metagenomics. [www.metagenomics.wiki](http://www.metagenomics.wiki/), http://www.metagenomics.wiki/tools/assembly/megahit.
-Mikheenko, Alla, et al. “MetaQUAST: Evaluation of Metagenome Assemblies.” Bioinformatics, vol. 32, no. 7, Apr. 2016, pp. 1088–90. DOI.org (Crossref), doi:10.1093/bioinformatics/btv697.
-Berkeleylab / MetaBAT / Wiki / Home — Bitbucket. https://bitbucket.org/berkeleylab/metabat/wiki/Home.
-“Ecogenomics/CheckM.” GitHub. github.com, https://github.com/Ecogenomics/CheckM.
-Seemann, Torsten. Tseemann/Prokka. 2014. 2020. GitHub, https://github.com/tseemann/prokka.
-Bwa. http://bio-bwa.sourceforge.net/bwa.shtml.
+1. MEGAHIT - Metagenomics. 
+2. Mikheenko, Alla, et al. “MetaQUAST: Evaluation of Metagenome Assemblies.” Bioinformatics, vol. 32, no. 7, Apr. 2016, pp. 1088–90. DOI.org (Crossref), doi:10.1093/bioinformatics/btv697.
+3. Berkeleylab / MetaBAT / Wiki / Home — Bitbucket. https://bitbucket.org/berkeleylab/metabat/wiki/Home.
+4. “Ecogenomics/CheckM.” GitHub. github.com, https://github.com/Ecogenomics/CheckM.
+5. Seemann, Torsten. Tseemann/Prokka. 2014. 2020. GitHub, https://github.com/tseemann/prokka.
+6. Bwa. http://bio-bwa.sourceforge.net/bwa.shtml.
