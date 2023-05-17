@@ -61,9 +61,7 @@ Differential expression - HTseq
 Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads seem and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.The criteria were as follows:
 
 -f fastqc
-
 -t 2
-
 -o / path to output directory
 
 
@@ -84,7 +82,9 @@ The same filename is used for paired reads, followed by an underscore designatin
 
 3. How is the quality of your data?
 
+Base quality before trimming:
 
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/per_base_quality_before%20trim.png)
 
 
 4. What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
@@ -123,6 +123,10 @@ It is expected that the final results will be more accurate because the data is 
 3. How is the quality of your data after trimming?
 
 All the sequences have a quality score higher than 30. Which is an improvement from the original results.
+
+Base quality after trimming:
+
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/per_base_quality_after%20trim.png)
 
 4. What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
