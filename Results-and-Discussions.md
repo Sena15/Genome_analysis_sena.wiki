@@ -1,7 +1,4 @@
 
-***
-# Results and Discussions:
-
 This page will record the analyses performed, the findings, and an analysis of those findings. We are only using a portion of the original data used in the research, thus the results we get will not be precisely the same as those in the paper.
 
 ***
@@ -61,7 +58,9 @@ Differential expression - HTseq
 Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads seem and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.The criteria were as follows:
 
 -f fastqc
+
 -t 2
+
 -o / path to output directory
 
 
@@ -100,11 +99,17 @@ We only have problems with the RNA data since it has not been trimmed, and this 
 Trimmomatic is a fast, multithreaded command line utility that may be used to trim, crop, and remove adapters from Illumina (FASTQ) data. According to the library preparation and downstream application, these adapters may actually be an issue, so it is preferable to get rid of them. Since our data consists of paired-end Illumina reads, we will use Trimmomatic's "pair-end mode," which accepts two input files and generates four output files (two paired and two unpaired)****. The criteria were as follows:
 
 PE - paired end mode 
+
 phred33 - Quality control
+
 ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa:2:30:10 
+
 LEADING:3
+
 TRAILING:3 
+
 SLIDINGWINDOW:4:30 
+
 MINLEN:50
 
 ***
@@ -144,9 +149,13 @@ SLIDING WINDOW: performs a sliding window trimming, cutting if the average quali
 An assembler especially designed for large and complex metagenomics NGS reads [1]. For this software we input fastq files and get as output fasta files, containing contigs. Megahit was run on the DNA data, SRR4342129 and SRR4342133. The parameters used were:
 
 --kmin-1pass
+
 --k-min 65
+
 --k-max 105
+
 --k-step 10
+
 
 ***
 
@@ -210,11 +219,11 @@ It's possible that because Metaquast employs a predetermined number of databases
 
 Results from SRR4342129:
 
-![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_29.png)
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new1.png)
 
 Results from SRR4342133:
 
-![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_33.png)
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new33.png)
 
 As previously stated, the reference publication used larger contigs and more data, and the following table shows that the great majority of our contigs are shorter than 1 kbp.
 
@@ -251,7 +260,9 @@ There are fewer contigs than there are overall. This is a result of the filters 
 When working with metagenomes, CheckM offers a set of tools for evaluating the quality of genomes. It provides you with a number of fundamental genome/bin statistics, estimates the completeness and contamination, and provides you with a rough taxonomic ID [4]. This software produces report files and accepts fasta files as input the parameters used were. 
 
 -x fa - Format is specified 
+
 --reduced_tree
+
 
 ***
 
@@ -301,7 +312,9 @@ We receive a large number of parameters from CheckM, as shown in the table above
 Prokka is a software pipeline that combines different tools for the annotation of prokaryotic genomes. It combines both structural and functional annotation by predicting and identifying genetic elements encoded in the genome [5]. This software takes as input fasta files and returns, among others gff files. The parameters used were:
 
 --kingdom: the default setting is bacteria, but in same cases it was specified to be archaea.
+
 --prefix: file name output.
+
 
 ***
 
@@ -342,8 +355,11 @@ The most recent method, BWA-MEM, which we utilized is typically advised for high
 Samtools is a set of utilities that manipulate alignments in the BAM format. It imports from and exports to the SAM (Sequence Alignment/Map) format, does sorting, merging and indexing, and allows to retrieve reads in any regions swiftly. Parameters used:
 
 samtools view
+
 samtools sort
+
 samtools flagstag
+
 
 This softwares will tells us how the genes are expressed in the different bins by mapping against the RNA reads. And because we are the RNA reads are from the oxic and hypoxic environments this will give us information on how the genes are expressed in different conditions.
 
@@ -377,9 +393,13 @@ Only the bins with contamination levels less than 11% underwent this study.
 Parameters used:
 
 -f bam: format of the input. In our case BAM.
+
 -r pos: the alignment has been sorted by alignment position.
+
 -t CDS: feature type, which is CDS in the GFF-file (coding sequence).
+
 -i ID: GFF-attribute which will be used as feature ID.
+
 -s no: whether the data is from a strand-specific assay. The default is yes, so we change it to no.
 
 Additionally, the sorted BAM-file as well as the GFF-file from the annotation were given as inputs. As Htseq will complain about nucleotide sequences being present in the GFF-file, those were removed simultaneously when running Htseq. Htseq was run twice for each bin, as one bin has t.
@@ -407,8 +427,10 @@ is a computational pipeline for reconstructing phylogenetic trees with high reso
  The parameters used were:
 
 -t: taxonomic predictions.
+
 --nproc: number of cores.
  
+
 ***
 
 **Questions**
