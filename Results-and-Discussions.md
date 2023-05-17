@@ -207,6 +207,7 @@ It's possible that because Metaquast employs a predetermined number of databases
 Results from SRR4342129:
 
 
+
 Results from SRR4342133:
 
 As previously stated, the reference publication used larger contigs and more data, and the following table shows that the great majority of our contigs are shorter than 1 kbp.
@@ -271,6 +272,11 @@ A preliminary ID might be quite useful to learn the species makeup because we ar
 
 **Results**
 
+for SRR4342129:
+
+![](https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/checkm_29.png)
+
+for SRR4342133
 
 
 We receive a large number of parameters from CheckM, as shown in the table above, but we wish to pay particular attention to completeness and contamination. These two characteristics will help us determine the bin's quality. Therefore, for the next analyses, we only chose the bins that had a low level of contamination and a high degree of completeness.
