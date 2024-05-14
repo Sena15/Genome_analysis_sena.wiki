@@ -1,5 +1,3 @@
-# Project plan 
-
 ## **Overview** 
 
 The research objective is to identify the metabolic potential and gene expression activity in the dead zones. various analyses can be helpful in finding the cosmopolitan bacterioplankton  lineages in the northern Gulf of Mexico. 
