@@ -1,5 +1,5 @@
+The analyses that have been done, their results, and their conclusions will all be documented on this page. The findings we obtain will differ slightly from those in the paper since we are just using a subset of the original data utilized in the study.
 
-This page will record the analyses performed, the findings, and an analysis of those findings. We are only using a portion of the original data used in the research, thus the results we get will not be precisely the same as those in the paper.
 
 ***
 
@@ -55,13 +55,14 @@ Differential expression - HTseq
 
 **Quality control**
 
-Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads seem and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.The criteria were as follows:
+Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads look and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.
+The parameters used were:
 
--f fastqc
+-f fastqc, format we are using.
 
--t 2
+-t 2, number of threads.
 
--o / path to output directory
+-o / path, path to output directory.
 
 
 ***
