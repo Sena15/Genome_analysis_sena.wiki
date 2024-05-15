@@ -4,7 +4,7 @@ This page will record the analyses performed, the findings, and an analysis of t
 ***
 
 
-### Analysis done:
+### Analysis done
 
 **The main analyses that can be used**
 
