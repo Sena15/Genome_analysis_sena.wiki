@@ -27,7 +27,7 @@ The analyses that have been done, their results, and their conclusions will all 
 
 # Data preprocessing
 
-## **Quality control**
+## **[Quality control](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/fastqc_code.sh)**
 
 Before we run any more analyses, FastQC will assess the quality of the raw data. So that we may have a better notion of how our reads look and, if necessary, remove any low-quality components. FastQC produces a report with graphical representations of the reads using fastqc files as input.
 
@@ -77,7 +77,7 @@ Base quality before trimming:
 ***
 
 
-## **Trimming: Trimmomatic**
+## **Trimming: [Trimmomatic](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/trimmomatic_command.txt)**
 
 Trimmomatic is a fast, multithreaded command line utility that may be used to trim, crop, and remove adapters from Illumina (FASTQ) data. According to the library preparation and downstream application, these adapters may actually be an issue, so it is preferable to get rid of them. Since our data consists of paired-end Illumina reads, we will use Trimmomatic's "pair-end mode," which accepts two input files and generates four output files (two paired and two unpaired). 
 
@@ -135,7 +135,7 @@ There was already enough quality in the trimmed DNA. The quality of the untrimme
 
 # Metagenomic assembly
 
-## **Megahit**
+## **[Megahit](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/megahit_command.txt)**
 
 An assembler especially designed for large and complex metagenomics NGS reads [1]. For this software we input fastq files and get as output fasta files, containing contigs. Megahit was run on the DNA data, SRR4342129 and SRR4342133. The parameters used were:
 
@@ -324,7 +324,7 @@ Almost all of the bins that were recovered have small levels of contamination. I
 
 # Functional Annotation
 
-### **Prokka**
+## **[Prokka](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/prokka_annotation.sh)**
 
 Prokka is a software pipeline that combines different tools for the annotation of prokaryotic genomes. It combines both structural and functional annotation by predicting and identifying genetic elements encoded in the genome [5]. This software takes as input fasta files and returns, among others gff files. The parameters used were:
 
@@ -415,7 +415,7 @@ Although there was a lot of diversity between the bins, the RNA mapping revealed
 
 # Read counting
 
-## **HTseq**
+## **HTseq** - [Scripts](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/HTseq29_code.sh)(https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/HTseq33_code.sh)
 
 If you are interested in learning how many RNA reads map to various genomic characteristics, such as genes or a particular contig, after mapping the reads to a reference. 
 
@@ -461,7 +461,7 @@ Since the bins cannot be compared to one another and since Prokka fails to ident
 
 # phylogeny
 
-## **Phylophlan**
+## **[Phylophlan](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/phylophlan29_code.sh)**
 
 is a computational pipeline for reconstructing phylogenetic trees with high resolution and accuracy using whole-genome sequence data. For metagenomic analysis, it is particularly recommended. This software produces a Newick Tree and a PhyloXML file from a genome file and two fasta files as its input and output, respectively.
 
