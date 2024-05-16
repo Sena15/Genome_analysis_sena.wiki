@@ -265,7 +265,7 @@ MetaBat exceeds other methods in terms of the number of bins found when used as 
 
 # Binning evaluation
 
-## **CheckM**
+## **[CheckM](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/checkm_code.sh)**
 
 When working with metagenomes, CheckM offers a set of tools for evaluating the quality of genomes. It provides you with a number of fundamental genome/bin statistics, estimates the completeness and contamination, and provides you with a rough taxonomic ID [4]. This software produces report files and accepts fasta files as input the parameters used were. 
 
