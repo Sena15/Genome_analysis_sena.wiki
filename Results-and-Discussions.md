@@ -223,7 +223,7 @@ Evaluates how good a newly generated genome assembly is. It can work both with a
 
 **Results from SRR4342129 and SRR4342133:**
 
-<img src="https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new1.png" width="300" height="500"> <img src="https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new33.png" width="300" height="500">
+<img src="https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new1.png" width="300" height="500"> <img src="https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/new33.png" width="300" height="500"> 
 
 > As previously stated, the reference publication used larger contigs and more data, and the following table shows that the great majority of our contigs are shorter than 1 kbp.
 
@@ -473,6 +473,10 @@ is a computational pipeline for reconstructing phylogenetic trees with high reso
  
 
 ***
+
+The bins with contamination levels less than 11% were the only ones subjected to this study. The "Interactive Tree of Life" website was used to process the tree that was acquired from PhylophlAn and provide a visual representation:
+
+<img src="https://github.com/Sena15/Genome_analysis_sena/blob/main/Images/Results_phylophlan.png" width="500" height="500">
 
 ### **Questions**
 
