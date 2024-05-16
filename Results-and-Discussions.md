@@ -237,7 +237,7 @@ Given the source of our reference genomes, it is not unexpected that there are s
 
 # Binning
 
-## **Metabat**
+## **[Metabat](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/binning_code.sh)**
 
 We must identify the several species that are present in our sample after compiling readings. We employed Metabat, a metagenome binning tool that incorporates empirical probabilistic distances between genome abundance and tetranucleotide frequency [3], for this job. Fasta files are sent to this software as input, and fasta files are returned in return. Metabat formed 12 and 23 bins.
 
