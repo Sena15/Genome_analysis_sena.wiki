@@ -370,7 +370,7 @@ Prokka's analysis identified many coding sequence parts as well as other functio
 
 # Mapping
 
-## **BWA/SAM tools**
+## **[BWA/SAM tools](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/bwa29_code.sh)**
 
 Low-divergent sequences can be mapped using BWA against a reference genome as long as they don't have an exon-intron structure. These labs will utilize it frequently to map reads against assembled genomes for various objectives.
 
@@ -415,7 +415,7 @@ Although there was a lot of diversity between the bins, the RNA mapping revealed
 
 # Read counting
 
-## **HTseq** - [Scripts](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/HTseq29_code.sh)(https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/HTseq33_code.sh)
+## **[HTseq](https://github.com/Sena15/Genome_analysis_sena/blob/4e993b70c405169c2eb4432a68d6fa5d4ec99aa6/Scripts/HTseq29_code.sh)** 
 
 If you are interested in learning how many RNA reads map to various genomic characteristics, such as genes or a particular contig, after mapping the reads to a reference. 
 
